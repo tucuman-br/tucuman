@@ -1,41 +1,48 @@
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\A_uint16_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3191s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint16_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint16_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.274s
+GOTO program creation time: 0.232s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.001s (16 assignments)
+Symex completed in: 0.000s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
 BMC program time: 0.001s
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint16_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
+
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\A_uint16_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3315s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint16_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint16_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.270s
+GOTO program creation time: 0.224s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
@@ -46,409 +53,507 @@ Building error trace
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint16_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint16_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint16_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint16_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint16_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\A_uint32_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.4653s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint32_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint32_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.284s
+GOTO program creation time: 0.213s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.001s (16 assignments)
+Symex completed in: 0.000s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.001s
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
+BMC program time: 0.000s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint32_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
 
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\A_uint32_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.7333s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint32_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint32_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.563s
+GOTO program creation time: 0.219s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
-Encoding to solver time: 0.001s
+Encoding to solver time: 0.000s
 Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.000s
+Runtime decision procedure: 0.001s
 Building error trace
 
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint32_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint32_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint32_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint32_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint32_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\A_uint64_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.361s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint64_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint64_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.310s
-GOTO program processing time: 0.000s
+GOTO program creation time: 0.220s
+GOTO program processing time: 0.001s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
 BMC program time: 0.001s
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint64_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
+
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\A_uint64_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3453s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint64_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint64_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.289s
+GOTO program creation time: 0.226s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
 Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.000s
+Runtime decision procedure: 0.001s
 Building error trace
 
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint64_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint64_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint64_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint64_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\A_uint64_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\B_uint16_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3192s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint16_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint16_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.272s
-GOTO program processing time: 0.000s
+GOTO program creation time: 0.223s
+GOTO program processing time: 0.001s
 Starting Bounded Model Checking
-Symex completed in: 0.001s (16 assignments)
+Symex completed in: 0.000s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 0 remaining after simplification (1 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 3 VCC(s), 0 remaining after simplification (0 assignments)
 BMC program time: 0.001s
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint16_t_aligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 7  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.1]             line 7  dereference failure: Incorrect alignment when accessing data object
+
+** 0 of 2 properties failed, 2 passed
+
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\B_uint16_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3322s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint16_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint16_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.270s
-GOTO program processing time: 0.000s
+GOTO program creation time: 0.217s
+GOTO program processing time: 0.001s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (19 assignments)
 Caching time: 0.000s (removed 1 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 2 remaining after simplification (3 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 3 VCC(s), 2 remaining after simplification (2 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
 Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.001s
+Runtime decision procedure: 0.003s
 Building error trace
 
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint16_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint16_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint16_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint16_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint16_t_misaligned.c, function main
+  FAILED       [main.object-out-of-bounds.1]  line 7  dereference failure: Access to object out of bounds
+  FAILED       [main.assertion.1]             line 7  dereference failure: Incorrect alignment when accessing data object
+
+** 2 of 2 properties failed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\B_uint32_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3215s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint32_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint32_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.271s
+GOTO program creation time: 0.219s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 0 remaining after simplification (1 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 3 VCC(s), 0 remaining after simplification (0 assignments)
 BMC program time: 0.001s
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint32_t_aligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 7  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.1]             line 7  dereference failure: Incorrect alignment when accessing data object
+
+** 0 of 2 properties failed, 2 passed
+
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\B_uint32_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.6814s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint32_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint32_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.424s
-GOTO program processing time: 0.000s
+GOTO program creation time: 0.228s
+GOTO program processing time: 0.001s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (19 assignments)
 Caching time: 0.000s (removed 1 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 2 remaining after simplification (3 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 3 VCC(s), 2 remaining after simplification (2 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
 Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.001s
+Runtime decision procedure: 0.002s
 Building error trace
 
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint32_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint32_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint32_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint32_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint32_t_misaligned.c, function main
+  FAILED       [main.object-out-of-bounds.1]  line 7  dereference failure: Access to object out of bounds
+  FAILED       [main.assertion.1]             line 7  dereference failure: Incorrect alignment when accessing data object
+
+** 2 of 2 properties failed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\B_uint64_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.5383s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint64_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint64_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.489s
-GOTO program processing time: 0.000s
+GOTO program creation time: 0.232s
+GOTO program processing time: 0.001s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 0 remaining after simplification (1 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 3 VCC(s), 0 remaining after simplification (0 assignments)
 BMC program time: 0.001s
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint64_t_aligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 7  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.1]             line 7  dereference failure: Incorrect alignment when accessing data object
+
+** 0 of 2 properties failed, 2 passed
+
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\B_uint64_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3299s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint64_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint64_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.273s
-GOTO program processing time: 0.001s
+GOTO program creation time: 0.237s
+GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (19 assignments)
+Symex completed in: 0.002s (19 assignments)
 Caching time: 0.000s (removed 1 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 2 remaining after simplification (3 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 3 VCC(s), 2 remaining after simplification (2 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
 Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.002s
+Runtime decision procedure: 0.003s
 Building error trace
 
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint64_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint64_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint64_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint64_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\B_uint64_t_misaligned.c, function main
+  FAILED       [main.object-out-of-bounds.1]  line 7  dereference failure: Access to object out of bounds
+  FAILED       [main.assertion.1]             line 7  dereference failure: Incorrect alignment when accessing data object
+
+** 2 of 2 properties failed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\C_uint16_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3178s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint16_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint16_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.270s
+GOTO program creation time: 0.216s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
 BMC program time: 0.001s
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint16_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
+
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\C_uint16_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3277s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint16_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint16_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.269s
-GOTO program processing time: 0.000s
+GOTO program creation time: 0.256s
+GOTO program processing time: 0.001s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (17 assignments)
+Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
 Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.000s
+Runtime decision procedure: 0.001s
 Building error trace
 
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint16_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint16_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint16_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint16_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint16_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\C_uint32_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3227s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint32_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint32_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.276s
+GOTO program creation time: 0.220s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
 BMC program time: 0.001s
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint32_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
+
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\C_uint32_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.342s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint32_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint32_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.287s
+GOTO program creation time: 0.227s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
@@ -459,183 +564,225 @@ Building error trace
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint32_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint32_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint32_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint32_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint32_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\C_uint64_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3274s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint64_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint64_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.279s
+GOTO program creation time: 0.220s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
 BMC program time: 0.001s
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint64_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
+
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\C_uint64_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3324s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint64_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint64_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.278s
-GOTO program processing time: 0.000s
+GOTO program creation time: 0.211s
+GOTO program processing time: 0.001s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
 Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.000s
+Runtime decision procedure: 0.001s
 Building error trace
 
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint64_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint64_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint64_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint64_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\C_uint64_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\D_uint16_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3369s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint16_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint16_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.273s
+GOTO program creation time: 0.222s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (20 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 3 remaining after simplification (5 assignments)
+Slicing time: 0.001s (removed 16 assignments)
+Generated 3 VCC(s), 3 remaining after simplification (4 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
 Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.000s
-BMC program time: 0.005s
+Runtime decision procedure: 0.001s
+BMC program time: 0.010s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint16_t_aligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 9  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.1]             line 9  dereference failure: Incorrect alignment when accessing data object
+
+** 0 of 2 properties failed, 2 passed
 
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\D_uint16_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3289s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint16_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint16_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.272s
-GOTO program processing time: 0.000s
+GOTO program creation time: 0.226s
+GOTO program processing time: 0.001s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (19 assignments)
+Symex completed in: 0.001s (19 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 16 assignments)
-Generated 3 VCC(s), 2 remaining after simplification (3 assignments)
+Slicing time: 0.000s (removed 17 assignments)
+Generated 3 VCC(s), 2 remaining after simplification (2 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
-Encoding to solver time: 0.000s
+Encoding to solver time: 0.001s
 Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.001s
+Runtime decision procedure: 0.002s
 Building error trace
 
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint16_t_misaligned.c line 13 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint16_t_misaligned.c line 13 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint16_t_misaligned.c line 13 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint16_t_misaligned.c line 13 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint16_t_misaligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 13  dereference failure: Access to object out of bounds
+  FAILED       [main.assertion.1]             line 13  dereference failure: Incorrect alignment when accessing data object
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\D_uint32_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3304s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint32_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint32_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.275s
-GOTO program processing time: 0.000s
+GOTO program creation time: 0.230s
+GOTO program processing time: 0.001s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (20 assignments)
-Caching time: 0.001s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 3 remaining after simplification (5 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.001s (removed 16 assignments)
+Generated 3 VCC(s), 3 remaining after simplification (4 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
-Encoding to solver time: 0.000s
+Encoding to solver time: 0.001s
 Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.001s
-BMC program time: 0.006s
+Runtime decision procedure: 0.000s
+BMC program time: 0.010s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint32_t_aligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 9  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.1]             line 9  dereference failure: Incorrect alignment when accessing data object
+
+** 0 of 2 properties failed, 2 passed
 
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\D_uint32_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3274s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint32_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint32_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.269s
-GOTO program processing time: 0.001s
+GOTO program creation time: 0.226s
+GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (19 assignments)
+Symex completed in: 0.002s (19 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 16 assignments)
-Generated 3 VCC(s), 2 remaining after simplification (3 assignments)
+Slicing time: 0.000s (removed 17 assignments)
+Generated 3 VCC(s), 2 remaining after simplification (2 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
@@ -646,132 +793,350 @@ Building error trace
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint32_t_misaligned.c line 13 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint32_t_misaligned.c line 13 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint32_t_misaligned.c line 13 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint32_t_misaligned.c line 13 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint32_t_misaligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 13  dereference failure: Access to object out of bounds
+  FAILED       [main.assertion.1]             line 13  dereference failure: Incorrect alignment when accessing data object
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\D_uint64_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.4037s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint64_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint64_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.294s
+GOTO program creation time: 0.223s
 GOTO program processing time: 0.001s
 Starting Bounded Model Checking
-Symex completed in: 0.002s (20 assignments)
-Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 3 remaining after simplification (5 assignments)
-No solver specified; defaulting to z3
-Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
-Encoding to solver time: 0.001s
-Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.000s
-BMC program time: 0.008s
-
-VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
-
-
-================================================================================
-ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\D_uint64_t_misaligned.c
-REPETICAO: 1/1
-TEMPO: 0.6809s
-================================================================================
-Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint64_t_misaligned.c
-Converting
-Generating GOTO Program
-GOTO program creation time: 0.507s
-GOTO program processing time: 0.000s
-Starting Bounded Model Checking
-Symex completed in: 0.001s (19 assignments)
+Symex completed in: 0.001s (20 assignments)
 Caching time: 0.000s (removed 0 assertions)
 Slicing time: 0.000s (removed 16 assignments)
-Generated 3 VCC(s), 2 remaining after simplification (3 assignments)
+Generated 3 VCC(s), 3 remaining after simplification (4 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
 Solving with solver Z3 v4.13.3
 Runtime decision procedure: 0.001s
+BMC program time: 0.009s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint64_t_aligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 9  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.1]             line 9  dereference failure: Incorrect alignment when accessing data object
+
+** 0 of 2 properties failed, 2 passed
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+
+
+================================================================================
+ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\D_uint64_t_misaligned.c
+REPETICAO: 1/1
+================================================================================
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint64_t_misaligned.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
+Generating GOTO Program
+GOTO program creation time: 0.217s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (19 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.001s (removed 17 assignments)
+Generated 3 VCC(s), 2 remaining after simplification (2 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
 Building error trace
 
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint64_t_misaligned.c line 13 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint64_t_misaligned.c line 13 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint64_t_misaligned.c line 13 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint64_t_misaligned.c line 13 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\D_uint64_t_misaligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 13  dereference failure: Access to object out of bounds
+  FAILED       [main.assertion.1]             line 13  dereference failure: Incorrect alignment when accessing data object
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.7478s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_aligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_aligned.c:4:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_aligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_aligned.c:4:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.557s
+GOTO program creation time: 0.236s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (20 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 14 assignments)
-Generated 2 VCC(s), 2 remaining after simplification (6 assignments)
+Slicing time: 0.000s (removed 15 assignments)
+Generated 2 VCC(s), 2 remaining after simplification (5 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
 Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.023s
-BMC program time: 0.028s
+Runtime decision procedure: 0.027s
+BMC program time: 0.035s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 10  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 10  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
 
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.4361s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c:4:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c:4:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.370s
+GOTO program creation time: 0.257s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (20 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 14 assignments)
-Generated 2 VCC(s), 2 remaining after simplification (6 assignments)
+Slicing time: 0.000s (removed 15 assignments)
+Generated 2 VCC(s), 2 remaining after simplification (5 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c line 8 column 5 function main thread 0
+----------------------------------------------------
+  k = 3 (00000000 00000000 00000000 00000011)
+
+State 2 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c line 9 column 5 function main thread 0
+----------------------------------------------------
+  p = (unsigned short int *)(&buf[0] + 7)
+
+State 3 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c line 10 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c line 10 column 5 function main
+  dereference failure: Incorrect alignment when accessing data object
+
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 10  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.array-bounds-violated.1]  line 10  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
+VERIFICATION FAILED
+ESBMC version 8.5.0 64-bit x86_64 windows
+
+
+================================================================================
+ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_aligned.c
+REPETICAO: 1/1
+================================================================================
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_aligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_aligned.c:4:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
+Generating GOTO Program
+GOTO program creation time: 0.218s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (20 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.001s (removed 15 assignments)
+Generated 2 VCC(s), 2 remaining after simplification (5 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.027s
+BMC program time: 0.036s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 10  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 10  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+
+
+================================================================================
+ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c
+REPETICAO: 1/1
+================================================================================
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c:4:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
+Generating GOTO Program
+GOTO program creation time: 0.232s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (20 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 15 assignments)
+Generated 2 VCC(s), 2 remaining after simplification (5 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.013s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c line 8 column 5 function main thread 0
+----------------------------------------------------
+  k = 0 (00000000 00000000 00000000 00000000)
+
+State 2 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c line 9 column 5 function main thread 0
+----------------------------------------------------
+  p = (unsigned int *)(&buf[0] + 1)
+
+State 3 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c line 10 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c line 10 column 5 function main
+  dereference failure: Incorrect alignment when accessing data object
+
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 10  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.array-bounds-violated.1]  line 10  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
+VERIFICATION FAILED
+ESBMC version 8.5.0 64-bit x86_64 windows
+
+
+================================================================================
+ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_aligned.c
+REPETICAO: 1/1
+================================================================================
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_aligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_aligned.c:4:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
+Generating GOTO Program
+GOTO program creation time: 0.239s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (20 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 15 assignments)
+Generated 2 VCC(s), 2 remaining after simplification (5 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.027s
+BMC program time: 0.035s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 10  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 10  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+
+
+================================================================================
+ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c
+REPETICAO: 1/1
+================================================================================
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c:4:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
+Generating GOTO Program
+GOTO program creation time: 0.215s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (20 assignments)
+Caching time: 0.001s (removed 0 assertions)
+Slicing time: 0.000s (removed 15 assignments)
+Generated 2 VCC(s), 2 remaining after simplification (5 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
@@ -782,282 +1147,151 @@ Building error trace
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c line 8 column 5 function main thread 0
-----------------------------------------------------
-  k = 2 (00000000 00000000 00000000 00000010)
-
-State 2 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c line 9 column 5 function main thread 0
-----------------------------------------------------
-  p = (unsigned short int *)(&buf[0] + 5)
-
-State 3 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c line 10 column 5 function main thread 0
-----------------------------------------------------
-Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint16_t_misaligned.c line 10 column 5 function main
-  dereference failure: Incorrect alignment when accessing data object
-
-
-VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
-
-
-================================================================================
-ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_aligned.c
-REPETICAO: 1/1
-TEMPO: 0.3834s
-================================================================================
-Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_aligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_aligned.c:4:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
-Converting
-Generating GOTO Program
-GOTO program creation time: 0.295s
-GOTO program processing time: 0.001s
-Starting Bounded Model Checking
-Symex completed in: 0.001s (20 assignments)
-Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 14 assignments)
-Generated 2 VCC(s), 2 remaining after simplification (6 assignments)
-No solver specified; defaulting to z3
-Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
-Encoding to solver time: 0.001s
-Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.025s
-BMC program time: 0.030s
-
-VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
-
-
-================================================================================
-ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c
-REPETICAO: 1/1
-TEMPO: 0.3445s
-================================================================================
-Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c:4:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
-Converting
-Generating GOTO Program
-GOTO program creation time: 0.279s
-GOTO program processing time: 0.001s
-Starting Bounded Model Checking
-Symex completed in: 0.001s (20 assignments)
-Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 14 assignments)
-Generated 2 VCC(s), 2 remaining after simplification (6 assignments)
-No solver specified; defaulting to z3
-Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
-Encoding to solver time: 0.001s
-Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.007s
-Building error trace
-
-[Counterexample]
-
-
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c line 8 column 5 function main thread 0
-----------------------------------------------------
-  k = 2 (00000000 00000000 00000000 00000010)
-
-State 2 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c line 9 column 5 function main thread 0
-----------------------------------------------------
-  p = (unsigned int *)(&buf[0] + 9)
-
-State 3 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c line 10 column 5 function main thread 0
-----------------------------------------------------
-Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint32_t_misaligned.c line 10 column 5 function main
-  dereference failure: Incorrect alignment when accessing data object
-
-
-VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
-
-
-================================================================================
-ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_aligned.c
-REPETICAO: 1/1
-TEMPO: 0.3427s
-================================================================================
-Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_aligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_aligned.c:4:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
-Converting
-Generating GOTO Program
-GOTO program creation time: 0.271s
-GOTO program processing time: 0.000s
-Starting Bounded Model Checking
-Symex completed in: 0.001s (20 assignments)
-Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 14 assignments)
-Generated 2 VCC(s), 2 remaining after simplification (6 assignments)
-No solver specified; defaulting to z3
-Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
-Encoding to solver time: 0.000s
-Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.017s
-BMC program time: 0.022s
-
-VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
-
-
-================================================================================
-ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c
-REPETICAO: 1/1
-TEMPO: 0.3455s
-================================================================================
-Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c:4:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
-Converting
-Generating GOTO Program
-GOTO program creation time: 0.284s
-GOTO program processing time: 0.000s
-Starting Bounded Model Checking
-Symex completed in: 0.001s (20 assignments)
-Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 14 assignments)
-Generated 2 VCC(s), 2 remaining after simplification (6 assignments)
-No solver specified; defaulting to z3
-Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
-Encoding to solver time: 0.000s
-Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.005s
-Building error trace
-
-[Counterexample]
-
-
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c line 8 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c line 8 column 5 function main thread 0
 ----------------------------------------------------
   k = 4 (00000000 00000000 00000000 00000100)
 
-State 2 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c line 9 column 5 function main thread 0
+State 2 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c line 9 column 5 function main thread 0
 ----------------------------------------------------
   p = (unsigned long long int *)(&buf[0] + 33)
 
-State 3 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c line 10 column 5 function main thread 0
+State 3 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c line 10 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c line 10 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c line 10 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\E_uint64_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 10  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.array-bounds-violated.1]  line 10  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\F_uint16_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3188s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint16_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint16_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.272s
+GOTO program creation time: 0.216s
 GOTO program processing time: 0.001s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (16 assignments)
+Symex completed in: 0.001s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.000s
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
+BMC program time: 0.001s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint16_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
 
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\F_uint16_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3299s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint16_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint16_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.271s
+GOTO program creation time: 0.233s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.002s (17 assignments)
+Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
 Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.001s
+Runtime decision procedure: 0.000s
 Building error trace
 
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint16_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint16_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint16_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint16_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint16_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\F_uint32_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3247s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint32_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint32_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.272s
-GOTO program processing time: 0.001s
+GOTO program creation time: 0.235s
+GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.000s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
 BMC program time: 0.000s
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint32_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
+
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\F_uint32_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3421s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint32_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint32_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.285s
-GOTO program processing time: 0.001s
+GOTO program creation time: 0.237s
+GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (17 assignments)
+Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
@@ -1068,301 +1302,69 @@ Building error trace
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint32_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint32_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint32_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint32_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint32_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\F_uint64_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3906s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint64_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint64_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.280s
+GOTO program creation time: 0.227s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
 BMC program time: 0.001s
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint64_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
+
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\F_uint64_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 1.7771s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint64_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint64_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 1.721s
-GOTO program processing time: 0.000s
-Starting Bounded Model Checking
-Symex completed in: 0.001s (17 assignments)
-Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
-No solver specified; defaulting to z3
-Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
-Encoding to solver time: 0.001s
-Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.000s
-Building error trace
-
-[Counterexample]
-
-
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint64_t_misaligned.c line 7 column 5 function main thread 0
-----------------------------------------------------
-Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint64_t_misaligned.c line 7 column 5 function main
-  dereference failure: Incorrect alignment when accessing data object
-
-
-VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
-
-
-================================================================================
-ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_aligned.c
-REPETICAO: 1/1
-TEMPO: 0.3328s
-================================================================================
-Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_aligned.c
-Converting
-Generating GOTO Program
-GOTO program creation time: 0.273s
-GOTO program processing time: 0.000s
-Starting Bounded Model Checking
-Symex completed in: 0.001s (16 assignments)
-Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.001s
-
-VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
-
-
-================================================================================
-ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_misaligned.c
-REPETICAO: 1/1
-TEMPO: 0.3426s
-================================================================================
-Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_misaligned.c
-Converting
-Generating GOTO Program
-GOTO program creation time: 0.288s
+GOTO program creation time: 0.226s
 GOTO program processing time: 0.001s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (17 assignments)
-Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
-No solver specified; defaulting to z3
-Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
-Encoding to solver time: 0.000s
-Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.000s
-Building error trace
-
-[Counterexample]
-
-
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_misaligned.c line 8 column 5 function main thread 0
-----------------------------------------------------
-Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_misaligned.c line 8 column 5 function main
-  dereference failure: Incorrect alignment when accessing data object
-
-
-VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
-
-
-================================================================================
-ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_aligned.c
-REPETICAO: 1/1
-TEMPO: 0.3299s
-================================================================================
-Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_aligned.c
-Converting
-Generating GOTO Program
-GOTO program creation time: 0.275s
-GOTO program processing time: 0.000s
-Starting Bounded Model Checking
-Symex completed in: 0.001s (16 assignments)
-Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.001s
-
-VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
-
-
-================================================================================
-ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_misaligned.c
-REPETICAO: 1/1
-TEMPO: 0.3372s
-================================================================================
-Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_misaligned.c
-Converting
-Generating GOTO Program
-GOTO program creation time: 0.274s
-GOTO program processing time: 0.000s
-Starting Bounded Model Checking
 Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
-No solver specified; defaulting to z3
-Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
-Encoding to solver time: 0.000s
-Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.000s
-Building error trace
-
-[Counterexample]
-
-
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_misaligned.c line 8 column 5 function main thread 0
-----------------------------------------------------
-Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_misaligned.c line 8 column 5 function main
-  dereference failure: Incorrect alignment when accessing data object
-
-
-VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
-
-
-================================================================================
-ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_aligned.c
-REPETICAO: 1/1
-TEMPO: 0.3259s
-================================================================================
-Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_aligned.c
-Converting
-Generating GOTO Program
-GOTO program creation time: 0.275s
-GOTO program processing time: 0.000s
-Starting Bounded Model Checking
-Symex completed in: 0.001s (16 assignments)
-Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.001s
-
-VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
-
-
-================================================================================
-ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_misaligned.c
-REPETICAO: 1/1
-TEMPO: 0.333s
-================================================================================
-Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_misaligned.c
-Converting
-Generating GOTO Program
-GOTO program creation time: 0.272s
-GOTO program processing time: 0.000s
-Starting Bounded Model Checking
-Symex completed in: 0.001s (17 assignments)
-Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
-No solver specified; defaulting to z3
-Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
-Encoding to solver time: 0.000s
-Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.000s
-Building error trace
-
-[Counterexample]
-
-
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_misaligned.c line 8 column 5 function main thread 0
-----------------------------------------------------
-Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_misaligned.c line 8 column 5 function main
-  dereference failure: Incorrect alignment when accessing data object
-
-
-VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
-
-
-================================================================================
-ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_aligned.c
-REPETICAO: 1/1
-TEMPO: 0.3355s
-================================================================================
-Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_aligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_aligned.c:3:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_aligned.c:13:31: warning: taking address of packed member 'b' of class or structure 'S' may result in an unaligned pointer value [-Waddress-of-packed-member]
-    uint16_t *p = (uint16_t*)&sp.b;
-                              ^~~~
-Converting
-Generating GOTO Program
-GOTO program creation time: 0.283s
-GOTO program processing time: 0.000s
-Starting Bounded Model Checking
-Symex completed in: 0.001s (16 assignments)
-Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.001s
-
-VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
-
-
-================================================================================
-ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_misaligned.c
-REPETICAO: 1/1
-TEMPO: 0.4174s
-================================================================================
-Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_misaligned.c
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_misaligned.c:7:31: warning: taking address of packed member 'b' of class or structure 'S' may result in an unaligned pointer value [-Waddress-of-packed-member]
-    uint16_t *p = (uint16_t*)&s.b;
-                              ^~~
-Converting
-Generating GOTO Program
-GOTO program creation time: 0.294s
-GOTO program processing time: 0.000s
-Starting Bounded Model Checking
-Symex completed in: 0.001s (18 assignments)
-Caching time: 0.000s (removed 1 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
@@ -1373,65 +1375,381 @@ Building error trace
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_misaligned.c line 8 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint64_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_misaligned.c line 8 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint64_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\F_uint64_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
+
+
+================================================================================
+ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_aligned.c
+REPETICAO: 1/1
+================================================================================
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_aligned.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
+Generating GOTO Program
+GOTO program creation time: 0.211s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (16 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
+BMC program time: 0.001s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 8  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 8  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+
+
+================================================================================
+ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_misaligned.c
+REPETICAO: 1/1
+================================================================================
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_misaligned.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
+Generating GOTO Program
+GOTO program creation time: 0.209s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (17 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_misaligned.c line 8 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_misaligned.c line 8 column 5 function main
+  dereference failure: Incorrect alignment when accessing data object
+
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint16_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 8  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 8  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
+VERIFICATION FAILED
+ESBMC version 8.5.0 64-bit x86_64 windows
+
+
+================================================================================
+ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_aligned.c
+REPETICAO: 1/1
+================================================================================
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_aligned.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
+Generating GOTO Program
+GOTO program creation time: 0.197s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Symex completed in: 0.000s (16 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
+BMC program time: 0.001s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 9  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 9  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+
+
+================================================================================
+ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_misaligned.c
+REPETICAO: 1/1
+================================================================================
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_misaligned.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
+Generating GOTO Program
+GOTO program creation time: 0.231s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (17 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.001s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_misaligned.c line 8 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_misaligned.c line 8 column 5 function main
+  dereference failure: Incorrect alignment when accessing data object
+
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint32_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 8  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 8  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
+VERIFICATION FAILED
+ESBMC version 8.5.0 64-bit x86_64 windows
+
+
+================================================================================
+ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_aligned.c
+REPETICAO: 1/1
+================================================================================
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_aligned.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
+Generating GOTO Program
+GOTO program creation time: 0.228s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (16 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
+BMC program time: 0.001s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 8  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 8  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+
+
+================================================================================
+ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_misaligned.c
+REPETICAO: 1/1
+================================================================================
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_misaligned.c
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
+Generating GOTO Program
+GOTO program creation time: 0.231s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (17 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_misaligned.c line 8 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_misaligned.c line 8 column 5 function main
+  dereference failure: Incorrect alignment when accessing data object
+
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\G_uint64_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 8  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 8  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
+VERIFICATION FAILED
+ESBMC version 8.5.0 64-bit x86_64 windows
+
+
+================================================================================
+ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_aligned.c
+REPETICAO: 1/1
+================================================================================
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_aligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_aligned.c:3:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_aligned.c:13:31: warning: taking address of packed member 'b' of class or structure 'S' may result in an unaligned pointer value [-Waddress-of-packed-member]
+   13 |     uint16_t *p = (uint16_t*)&sp.b;
+      |                               ^~~~
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
+Generating GOTO Program
+GOTO program creation time: 0.234s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (16 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 3 VCC(s), 0 remaining after simplification (0 assignments)
+BMC program time: 0.001s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_aligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 14  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.1]             line 14  dereference failure: Incorrect alignment when accessing data object
+
+** 0 of 2 properties failed, 2 passed
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+
+
+================================================================================
+ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_misaligned.c
+REPETICAO: 1/1
+================================================================================
+Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_misaligned.c
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_misaligned.c:7:31: warning: taking address of packed member 'b' of class or structure 'S' may result in an unaligned pointer value [-Waddress-of-packed-member]
+    7 |     uint16_t *p = (uint16_t*)&s.b;
+      |                               ^~~
+Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
+Generating GOTO Program
+GOTO program creation time: 0.242s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (18 assignments)
+Caching time: 0.000s (removed 1 assertions)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 3 VCC(s), 1 remaining after simplification (1 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.001s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_misaligned.c line 8 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_misaligned.c line 8 column 5 function main
+  dereference failure: Incorrect alignment when accessing data object
+
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint16_t_misaligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 8  dereference failure: Access to object out of bounds
+  FAILED       [main.assertion.1]             line 8  dereference failure: Incorrect alignment when accessing data object
+
+** 1 of 2 properties failed, 1 passed
+
+VERIFICATION FAILED
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.6505s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_aligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_aligned.c:3:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_aligned.c:13:31: warning: taking address of packed member 'b' of class or structure 'S' may result in an unaligned pointer value [-Waddress-of-packed-member]
-    uint32_t *p = (uint32_t*)&sp.b;
-                              ^~~~
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_aligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_aligned.c:3:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_aligned.c:13:31: warning: taking address of packed member 'b' of class or structure 'S' may result in an unaligned pointer value [-Waddress-of-packed-member]
+   13 |     uint32_t *p = (uint32_t*)&sp.b;
+      |                               ^~~~
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.511s
-GOTO program processing time: 0.001s
+GOTO program creation time: 0.240s
+GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (16 assignments)
+Symex completed in: 0.001s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.000s
+Slicing time: 0.000s (removed 16 assignments)
+Generated 3 VCC(s), 0 remaining after simplification (0 assignments)
+BMC program time: 0.001s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_aligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 14  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.1]             line 14  dereference failure: Incorrect alignment when accessing data object
+
+** 0 of 2 properties failed, 2 passed
 
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.5835s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_misaligned.c
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_misaligned.c:7:31: warning: taking address of packed member 'b' of class or structure 'S' may result in an unaligned pointer value [-Waddress-of-packed-member]
-    uint32_t *p = (uint32_t*)&s.b;
-                              ^~~
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_misaligned.c
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_misaligned.c:7:31: warning: taking address of packed member 'b' of class or structure 'S' may result in an unaligned pointer value [-Waddress-of-packed-member]
+    7 |     uint32_t *p = (uint32_t*)&s.b;
+      |                               ^~~
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.518s
-GOTO program processing time: 0.000s
+GOTO program creation time: 0.227s
+GOTO program processing time: 0.001s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (18 assignments)
+Symex completed in: 0.001s (18 assignments)
 Caching time: 0.000s (removed 1 assertions)
-Slicing time: 0.001s (removed 15 assignments)
-Generated 3 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 3 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
@@ -1442,65 +1760,79 @@ Building error trace
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_misaligned.c line 8 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_misaligned.c line 8 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_misaligned.c line 8 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_misaligned.c line 8 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint32_t_misaligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 8  dereference failure: Access to object out of bounds
+  FAILED       [main.assertion.1]             line 8  dereference failure: Incorrect alignment when accessing data object
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3221s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_aligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_aligned.c:3:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_aligned.c:13:31: warning: taking address of packed member 'b' of class or structure 'S' may result in an unaligned pointer value [-Waddress-of-packed-member]
-    uint64_t *p = (uint64_t*)&sp.b;
-                              ^~~~
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_aligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_aligned.c:3:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_aligned.c:13:31: warning: taking address of packed member 'b' of class or structure 'S' may result in an unaligned pointer value [-Waddress-of-packed-member]
+   13 |     uint64_t *p = (uint64_t*)&sp.b;
+      |                               ^~~~
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.271s
+GOTO program creation time: 0.213s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.001s (16 assignments)
+Symex completed in: 0.002s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.001s
+Slicing time: 0.000s (removed 16 assignments)
+Generated 3 VCC(s), 0 remaining after simplification (0 assignments)
+BMC program time: 0.002s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_aligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 14  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.1]             line 14  dereference failure: Incorrect alignment when accessing data object
+
+** 0 of 2 properties failed, 2 passed
 
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3286s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_misaligned.c
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_misaligned.c:7:31: warning: taking address of packed member 'b' of class or structure 'S' may result in an unaligned pointer value [-Waddress-of-packed-member]
-    uint64_t *p = (uint64_t*)&s.b;
-                              ^~~
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_misaligned.c
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_misaligned.c:7:31: warning: taking address of packed member 'b' of class or structure 'S' may result in an unaligned pointer value [-Waddress-of-packed-member]
+    7 |     uint64_t *p = (uint64_t*)&s.b;
+      |                               ^~~
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.273s
-GOTO program processing time: 0.001s
+GOTO program creation time: 0.235s
+GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.000s (18 assignments)
 Caching time: 0.000s (removed 1 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 3 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 3 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
@@ -1511,114 +1843,142 @@ Building error trace
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_misaligned.c line 8 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_misaligned.c line 8 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_misaligned.c line 8 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_misaligned.c line 8 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\H_uint64_t_misaligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 8  dereference failure: Access to object out of bounds
+  FAILED       [main.assertion.1]             line 8  dereference failure: Incorrect alignment when accessing data object
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\I_uint16_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3158s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint16_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint16_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.270s
-GOTO program processing time: 0.001s
+GOTO program creation time: 0.240s
+GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.000s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.000s
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
+BMC program time: 0.001s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint16_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
 
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\I_uint16_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.415s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint16_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint16_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.286s
-GOTO program processing time: 0.001s
+GOTO program creation time: 0.202s
+GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (17 assignments)
+Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
 Solving with solver Z3 v4.13.3
-Runtime decision procedure: 0.000s
+Runtime decision procedure: 0.001s
 Building error trace
 
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint16_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint16_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint16_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint16_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint16_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\I_uint32_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3232s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint32_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint32_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.270s
+GOTO program creation time: 0.209s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.001s (16 assignments)
+Symex completed in: 0.000s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.001s
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
+BMC program time: 0.000s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint32_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
 
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\I_uint32_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3315s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint32_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint32_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.275s
-GOTO program processing time: 0.000s
+GOTO program creation time: 0.215s
+GOTO program processing time: 0.001s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (17 assignments)
+Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
@@ -1629,55 +1989,69 @@ Building error trace
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint32_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint32_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint32_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint32_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint32_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\I_uint64_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3308s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint64_t_aligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint64_t_aligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.279s
+GOTO program creation time: 0.224s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (16 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 0 remaining after simplification (1 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 0 remaining after simplification (0 assignments)
 BMC program time: 0.001s
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint64_t_aligned.c, function main
+  PASSED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 0 of 2 properties failed, 2 passed
+
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\I_uint64_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3401s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint64_t_misaligned.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint64_t_misaligned.c
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.283s
+GOTO program creation time: 0.243s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 15 assignments)
-Generated 2 VCC(s), 1 remaining after simplification (2 assignments)
+Slicing time: 0.000s (removed 16 assignments)
+Generated 2 VCC(s), 1 remaining after simplification (1 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
@@ -1688,197 +2062,310 @@ Building error trace
 [Counterexample]
 
 
-State 1 file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint64_t_misaligned.c line 7 column 5 function main thread 0
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint64_t_misaligned.c line 7 column 5 function main thread 0
 ----------------------------------------------------
 Violated property:
-  file C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint64_t_misaligned.c line 7 column 5 function main
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint64_t_misaligned.c line 7 column 5 function main
   dereference failure: Incorrect alignment when accessing data object
 
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\I_uint64_t_misaligned.c, function main
+  FAILED       [main.assertion.1]              line 7  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]  line 7  dereference failure: array bounds violated
+
+** 1 of 2 properties failed, 1 passed
+
 VERIFICATION FAILED
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3295s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_aligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_aligned.c:3:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_aligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_aligned.c:3:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.279s
-GOTO program processing time: 0.000s
+GOTO program creation time: 0.253s
+GOTO program processing time: 0.001s
 Starting Bounded Model Checking
 Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 16 assignments)
-Generated 3 VCC(s), 0 remaining after simplification (1 assignments)
+Slicing time: 0.000s (removed 17 assignments)
+Generated 3 VCC(s), 0 remaining after simplification (0 assignments)
 BMC program time: 0.001s
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_aligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 9  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.1]             line 9  dereference failure: Incorrect alignment when accessing data object
+
+** 0 of 2 properties failed, 2 passed
+
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3313s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_misaligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_misaligned.c:3:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_misaligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_misaligned.c:3:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.279s
+GOTO program creation time: 0.239s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (17 assignments)
+Symex completed in: 0.001s (19 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 16 assignments)
-Generated 3 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.001s
+Slicing time: 0.000s (removed 17 assignments)
+Generated 3 VCC(s), 2 remaining after simplification (2 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Building error trace
 
-VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+[Counterexample]
+
+
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_misaligned.c line 11 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_misaligned.c line 11 column 5 function main
+  dereference failure: Incorrect alignment when accessing data object
+
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint16_t_misaligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 11  dereference failure: Access to object out of bounds
+  FAILED       [main.assertion.1]             line 11  dereference failure: Incorrect alignment when accessing data object
+
+** 1 of 2 properties failed, 1 passed
+
+VERIFICATION FAILED
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3236s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_aligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_aligned.c:3:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_aligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_aligned.c:3:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.278s
-GOTO program processing time: 0.001s
+GOTO program creation time: 0.225s
+GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (17 assignments)
+Symex completed in: 0.001s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.001s (removed 16 assignments)
-Generated 3 VCC(s), 0 remaining after simplification (1 assignments)
+Slicing time: 0.000s (removed 17 assignments)
+Generated 3 VCC(s), 0 remaining after simplification (0 assignments)
 BMC program time: 0.001s
 
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_aligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 10  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.1]             line 10  dereference failure: Incorrect alignment when accessing data object
+
+** 0 of 2 properties failed, 2 passed
+
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.3325s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_misaligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_misaligned.c:3:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_misaligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_misaligned.c:3:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.282s
-GOTO program processing time: 0.001s
+GOTO program creation time: 0.242s
+GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.000s (17 assignments)
+Symex completed in: 0.000s (19 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 16 assignments)
-Generated 3 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.000s
+Slicing time: 0.001s (removed 17 assignments)
+Generated 3 VCC(s), 2 remaining after simplification (2 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Building error trace
 
-VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+[Counterexample]
+
+
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_misaligned.c line 12 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_misaligned.c line 12 column 5 function main
+  dereference failure: Incorrect alignment when accessing data object
+
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint32_t_misaligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 12  dereference failure: Access to object out of bounds
+  FAILED       [main.assertion.1]             line 12  dereference failure: Incorrect alignment when accessing data object
+
+** 1 of 2 properties failed, 1 passed
+
+VERIFICATION FAILED
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_aligned.c
 REPETICAO: 1/1
-TEMPO: 0.3345s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_aligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_aligned.c:3:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_aligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_aligned.c:3:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.286s
-GOTO program processing time: 0.000s
+GOTO program creation time: 0.246s
+GOTO program processing time: 0.001s
 Starting Bounded Model Checking
-Symex completed in: 0.001s (17 assignments)
+Symex completed in: 0.002s (17 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 16 assignments)
-Generated 3 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.001s
+Slicing time: 0.000s (removed 17 assignments)
+Generated 3 VCC(s), 0 remaining after simplification (0 assignments)
+BMC program time: 0.002s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_aligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 10  dereference failure: Access to object out of bounds
+  PASSED       [main.assertion.1]             line 10  dereference failure: Incorrect alignment when accessing data object
+
+** 0 of 2 properties failed, 2 passed
 
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_misaligned.c
 REPETICAO: 1/1
-TEMPO: 0.4201s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_misaligned.c
-In file included from C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_misaligned.c:3:
-C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4/verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
-    #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
-            ^
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_misaligned.c
+In file included from C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_misaligned.c:3:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\verifier.h:82:13: warning: verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver) [-W#pragma-messages]
+   82 |     #pragma message "verifier.h: branch = ESBMC (__ESBMC__ passado pelo driver)"
+      |             ^
 Converting
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.291s
+GOTO program creation time: 0.238s
 GOTO program processing time: 0.000s
 Starting Bounded Model Checking
-Symex completed in: 0.001s (17 assignments)
+Symex completed in: 0.001s (19 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 16 assignments)
-Generated 3 VCC(s), 0 remaining after simplification (1 assignments)
-BMC program time: 0.001s
+Slicing time: 0.001s (removed 17 assignments)
+Generated 3 VCC(s), 2 remaining after simplification (2 assignments)
+No solver specified; defaulting to z3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Building error trace
 
-VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+[Counterexample]
+
+
+State 1 file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_misaligned.c line 12 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_misaligned.c line 12 column 5 function main
+  dereference failure: Incorrect alignment when accessing data object
+
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\J_uint64_t_misaligned.c, function main
+  PASSED       [main.object-out-of-bounds.1]  line 12  dereference failure: Access to object out of bounds
+  FAILED       [main.assertion.1]             line 12  dereference failure: Incorrect alignment when accessing data object
+
+** 1 of 2 properties failed, 1 passed
+
+VERIFICATION FAILED
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 
 ================================================================================
 ARQUIVO: benchmark_sem_assertions_alinhamento_natural_v4\byte_level_memory.c
 REPETICAO: 1/1
-TEMPO: 0.778s
 ================================================================================
 Target: 64-bit little-endian x86_64-unknown-windows with esbmclibc
-Parsing C:\Wesley\UFAM\esbmc-windows\windows-release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\byte_level_memory.c
+Parsing C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\byte_level_memory.c
 Converting
+WARNING: no definition for external symbol stdin declared at file C:/esbmc-vfs/libc/headers\stdio.h line 29 column 1
+WARNING: no definition for external symbol stdout declared at file C:/esbmc-vfs/libc/headers\stdio.h line 30 column 1
+WARNING: no definition for external symbol stderr declared at file C:/esbmc-vfs/libc/headers\stdio.h line 31 column 1
+WARNING: no definition for external symbol __security_cookie declared at file C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h line 404 column 1
 Generating GOTO Program
-GOTO program creation time: 0.608s
+GOTO program creation time: 0.249s
 GOTO program processing time: 0.001s
 Starting Bounded Model Checking
-Symex completed in: 0.012s (51 assignments)
+Symex completed in: 0.008s (51 assignments)
 Caching time: 0.000s (removed 0 assertions)
-Slicing time: 0.000s (removed 46 assignments)
-Generated 13 VCC(s), 1 remaining after simplification (5 assignments)
+Slicing time: 0.000s (removed 47 assignments)
+Generated 15 VCC(s), 1 remaining after simplification (4 assignments)
 No solver specified; defaulting to z3
 Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
 Encoding to solver time: 0.000s
 Solving with solver Z3 v4.13.3
 Runtime decision procedure: 0.000s
-BMC program time: 0.016s
+BMC program time: 0.014s
+
+** Results:
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\byte_level_memory.c, function load16
+  PASSED       [load16.array-bounds-violated.1]     line  39  array bounds violated: array `Memory' lower bound
+  PASSED       [load16.array-bounds-violated.2]     line  39  array bounds violated: array `Memory' upper bound
+  PASSED       [load16.array-bounds-violated.3]     line  40  array bounds violated: array `Memory' lower bound
+  PASSED       [load16.array-bounds-violated.4]     line  40  array bounds violated: array `Memory' upper bound
+  PASSED       [load16.arithmetic-overflow.1]       line  42  arithmetic overflow on shl
+  PASSED       [load16.shift-undefined-behavior.1]  line  42  undefined behavior on shift operation shl
+C:\Wesley\UFAM\Sistemas de Tempo Real\esbmc\release\bin\benchmark_v4_3\benchmark_sem_assertions_alinhamento_natural_v4\byte_level_memory.c, function store8
+  PASSED       [store8.array-bounds-violated.1]     line  24  array bounds violated: array `Memory' lower bound
+  PASSED       [store8.array-bounds-violated.2]     line  24  array bounds violated: array `Memory' upper bound
+C:/esbmc-vfs/libc/library/string.c, function memset
+  PASSED       [memset.null-pointer-dereference.1]  line 314  dereference failure: NULL pointer
+
+** 0 of 9 properties failed, 9 passed
 
 VERIFICATION SUCCESSFUL
-ESBMC version 8.2.0 64-bit x86_64 windows
+ESBMC version 8.5.0 64-bit x86_64 windows
 
 

@@ -141,7 +141,7 @@ docker pull klee/klee
 ---
 ESBMC (Windows)
 
-Baixe em: https://github.com/esbmc/esbmc/releases (testado com 8.2.0)
+Baixe em: https://github.com/esbmc/esbmc/releases (testado com 8.5)
 Execute via `scripts_execucao/benchmark_esbmc_runner.py`.
 
 ---
