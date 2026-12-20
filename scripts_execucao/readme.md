@@ -190,7 +190,8 @@ Nenhuma variável precisa ser definida para o tucuman se o repositório for clon
 |---|---|---|---|
 | **Tucuman** | ✅ 90% (estável) | ✅ 90% (idêntico) | ⚠️ Todos os grupos, exceto Grupo E (sempre `UNKNOWN`) |
 | **CBMC** | ⚠️ Maioria `UNKNOWN` (10% acc.) | ✅ 100% | ⚠️ Falha quando não há asserções |
-| **ESBMC** | ✅ 93–95% | ⚠️ Instável* — baixo desempenho com alinhamento natural (50%, 100% FP), recupera com explícito (83%) | 🌓 Mas sensível à forma (natural × explícito) |
+| **ESBMC** | ✅ 100% | ⚠️✅ 95%. Alguns casos do cenário com asserção e alinhamento
+natural do grupo H classificados como Violation | ✅ Incorpora verificações explícitas de alinhamento |
 | **CPAchecker** | ❌ Não detecta nenhuma violação (FN=30) | ⚠️ Parcial (65%), FP concentrado em A/E/F/G/I | ⚠️ Instável entre rodadas (chegou a 100% `UNKNOWN` em versões anteriores) |
 | **KLEE** | ❌ Não detecta nenhuma violação (FN=30) | ✅ 100% | ⚠️ Falha quando não há asserções |
 | **SeaHorn** | ❌ Não detecta nenhuma violação (FN=30) | ⚠️ Só falso positivo, nunca falso negativo (67–83%) | 🌓 Melhora bastante com alinhamento explícito |
@@ -202,11 +203,21 @@ Nenhuma variável precisa ser definida para o tucuman se o repositório for clon
 
 ---
 Esta matriz está ancorada principalmente na rodada mais recente e estável (v4.3).
----
-*ESBMC: ticket aberto
-esbmc#6949: #pragma packé honrado em`sizeof` mas ignorado nos offsets dos campos; acesso desalinhado real passa como seguro (confirmado por UBSan).
-esbmc#6950: _Alignas é descartado quando aplicado a variável de tipo struct
-esbmc#6951: check_alignment e o modelo de espaço de endereços discordam sobre o alinhamento do endereço-base, na mesma execução
+
+*ESBMC: ticket aberto (issue #7707)
+Os mesmos seis programas expõem um resíduo da issue #6951 que o PR #6957 não fechou. O ESBMC ainda carrega dois modelos incompatíveis do alinhamento da base quando o objeto é `packed`:
+```c
+struct __attribute__((packed)) S { char a; char pad[7]; uint64_t b; };
+struct S sp;  uint64_t *p = (uint64_t *)&sp.b;
+
+uint64_t z = *p;       // -> alignment check PASSED / SUCCESSFUL
+assert(((uintptr_t)p % 8) == 0);   // -> FAILED
+```
+Causa raiz. `dereferencet::check_alignment` (`src/pointer-analysis/dereference.cpp:2853`) testa apenas `offset % largura == 0`, onde `offset` é o deslocamento dentro do objeto; nunca consulta o alinhamento da base. O PR #6957 resolveu a divergência dando aos objetos não-`packed` o alinhamento fundamental da ABI, mas excluiu explicitamente os tipos `packed` (`declines _alignment`, `src/solvers/smt/smt_memspace.cpp:381`). Para esses, a base continua irrestrita enquanto a checagem segue assumindo-a alinhada.
+Confirmado sob Bitwuzla e Z3. O efeito é um falso negativo, com a testemunha de execução do achado F2.
+Vale notar a delimitação: o acesso packed direto (`uint64_t z = sp.b;`) não é UB — o compilador gera acesso byte a byte — e ali o ESBMC acerta ao reportar SUCCESSFUL. O problema é só o ponteiro “lavado”, depois que `&sp.b` virou `uint64_t *`.
+Abri a issue para o time do ESBMC: https://github.com/esbmc/esbmc/issues/7707. O reprodutor mínimo está em `repro/packed_base_align.c`.
+Consequência para as tabelas: os 3 casos que restam como “FP” do ESBMC em S3 são, na verdade, acertos contra o rótulo corrigido; e os 3 de S1 viram falsos negativos.
 
 ---
 Citação

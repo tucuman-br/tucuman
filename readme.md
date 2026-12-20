@@ -37,7 +37,7 @@ O Tucuman foi desenvolvido para preencher essa lacuna, inferindo automaticamente
   - OK
   - PARCIALMENTE ALINHADO
   - VIOLATION
-  - NKNOWN
+  - UNKNOWN
 
 ---
 
@@ -213,6 +213,10 @@ O projeto apresenta as seguintes contribuições:
   - CPAchecker;
   - KLEE;
   - SeaHorn;
+
+- O benchmark encontrou três defeitos reais num verificador maduro, e os três foram corrigidos a montante. Isso é uma contribuição verificável, datada e rastreável — muito mais forte do que uma tabela comparativa favorável, que qualquer release seguinte pode invalidar. O benchmark provou ter valor diagnóstico, que é exatamente o que se espera de um conjunto de testes novo numa área sem cobertura no SV-COMP.
+E há um quarto defeito, residual no ESBMC, que o benchmark também expõe e que continua aberto (issue #7707).
+Nota: Tucuman não compete com o ESBMC em acurácia — compete em independência de anotação e em transparência do modelo, e serve como oráculo diferencial capaz de localizar divergências entre modelos de memória.
 
 ---
 
