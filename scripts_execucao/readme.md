@@ -171,7 +171,7 @@ Nenhuma variável precisa ser definida para o tucuman se o repositório for clon
 | **B** | `(T*)((char*)&x + 1)` | `u16`, `u32`, `u64` | 6 |
 | **C** | `(T*)&vec[1]` | `u16`, `u32`, `u64` | 6 |
 | **D** | `(T*)(base + offsetof(...))` | `u16`, `u32`, `u64` | 6 |
-| **E** | `(T*)(base + i)` simbólico | `u16`, `u32`, `u64` | 6 |
+| **E** | `(T*)(base + i)(T*)(buf + k * sizeof(T))` simbólico | `u16`, `u32`, `u64` | 6 |
 | **F** | `(T*)((char*)p + sizeof(char))` | `u16`, `u32`, `u64` | 6 |
 | **G** | `(T*)(buf + N)` ímpar | `u16`, `u32`, `u64` | 6 |
 | **H** | `(T*)&s.b` acesso bruto | `u16`, `u32`, `u64` | 6 |

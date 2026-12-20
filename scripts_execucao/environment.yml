@@ -8,8 +8,8 @@ channels:
   - conda-forge
 
 dependencies:
-  - python=3.11
+  - python=3.14.4
   - openjdk>=17
   - pip
   - pip:
-    - z3-solver==4.13.0.0
+    - z3-solver==4.13.3 - 64 bit
