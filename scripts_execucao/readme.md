@@ -215,7 +215,7 @@ assert(((uintptr_t)p % 8) == 0);   // -> FAILED
 Causa raiz. `dereferencet::check_alignment` (`src/pointer-analysis/dereference.cpp:2853`) testa apenas `offset % largura == 0`, onde `offset` é o deslocamento dentro do objeto; nunca consulta o alinhamento da base. O PR #6957 resolveu a divergência dando aos objetos não-`packed` o alinhamento fundamental da ABI, mas excluiu explicitamente os tipos `packed` (`declines _alignment`, `src/solvers/smt/smt_memspace.cpp:381`). Para esses, a base continua irrestrita enquanto a checagem segue assumindo-a alinhada.
 Confirmado sob Bitwuzla e Z3. O efeito é um falso negativo, com a testemunha de execução do achado F2.
 Vale notar a delimitação: o acesso packed direto (`uint64_t z = sp.b;`) não é UB — o compilador gera acesso byte a byte — e ali o ESBMC acerta ao reportar SUCCESSFUL. O problema é só o ponteiro “lavado”, depois que `&sp.b` virou `uint64_t *`.
-Abri a issue para o time do ESBMC: https://github.com/esbmc/esbmc/issues/7707. O reprodutor mínimo está em `repro/packed_base_align.c`.
+Aberto a issue para o time do ESBMC: https://github.com/esbmc/esbmc/issues/7707. O reprodutor mínimo está em `repro/packed_base_align.c`.
 Consequência para as tabelas: os 3 casos que restam como “FP” do ESBMC em S3 são, na verdade, acertos contra o rótulo corrigido; e os 3 de S1 viram falsos negativos.
 
 ---
