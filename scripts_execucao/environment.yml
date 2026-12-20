@@ -12,4 +12,4 @@ dependencies:
   - openjdk>=17
   - pip
   - pip:
-    - z3-solver==4.13.3 - 64 bit
+    - z3-solver==4.13.3
