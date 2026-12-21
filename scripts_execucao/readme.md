@@ -191,9 +191,9 @@ Nenhuma variável precisa ser definida para o tucuman se o repositório for clon
 | **Tucuman** | ✅ 90% (estável) | ✅ 90% (idêntico) | ⚠️ Todos os grupos, exceto Grupo E (sempre `UNKNOWN`) |
 | **CBMC** | ⚠️ Maioria `UNKNOWN` (55% acc.) | ✅ 100% | ⚠️ Falha quando não há asserções |
 | **ESBMC** | ✅ 100% | ⚠️✅ 95%. Alguns casos do cenário com asserção e alinhamento natural do grupo H classificados como Violation | ✅ Incorpora verificações explícitas de alinhamento |
-| **CPAchecker** | ⚠️ Maioria UNKNOWN (150% acc.) | ⚠️ Parcial (65%), FP concentrado em A/E/F/G/I | ⚠️ Instável entre rodadas (chegou a 100% `UNKNOWN` em versões anteriores) |
-| **KLEE** | ⚠️ Maioria UNKNOWN (55% acc.) | ✅ 100% | ⚠️ Falha quando não há asserções |
-| **SeaHorn** | ⚠️ Maioria UNKNOWN (150% acc.) | ⚠️ Só falso positivo, nunca falso negativo (67–83%) | 🌓 Melhora bastante com alinhamento explícito |
+| **CPAchecker** | ⚠️ Maioria `UNKNOWN` (50% acc.) | ⚠️ Parcial (65%), FP concentrado em A/E/F/G/I | ⚠️ Instável entre rodadas (chegou a 100% `UNKNOWN` em versões anteriores) |
+| **KLEE** | ⚠️ Maioria U`UNKNOWN` (55% acc.) | ✅ 100% | ⚠️ Falha quando não há asserções |
+| **SeaHorn** | ⚠️ Maioria U`UNKNOWN` (50 acc.) | ⚠️ Só falso positivo, nunca falso negativo (67–83%) | 🌓 Melhora bastante com alinhamento explícito |
 
 
 
